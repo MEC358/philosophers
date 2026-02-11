@@ -1,0 +1,2 @@
+# philosophers
+dining philosophers' problem
